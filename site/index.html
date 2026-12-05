@@ -325,8 +325,33 @@
   "mainEntityOfPage": "https://abdellah-hassani.fr/greffier/origines.html"
 }
 </script>
+<style id="ah-bar-css">
+  .ah-bar { position: relative; z-index: 1000; background: #1a1d22; color: #eaebe6;
+    font: 500 12px/1 "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace; letter-spacing: .04em; }
+  .ah-bar-in { max-width: 1180px; margin: 0 auto; padding: 0 clamp(14px, 4vw, 32px); height: 34px;
+    display: flex; align-items: center; gap: 12px; }
+  .ah-bar a { color: inherit; text-decoration: none; display: inline-flex; align-items: center; gap: 9px; }
+  .ah-bar svg { width: 20px; height: 20px; flex: none; display: block; }
+  .ah-bar .ah-sub { color: #9a9d95; }
+  .ah-bar .ah-go { margin-left: auto; border-bottom: 1px solid rgba(234, 235, 230, .35); padding-bottom: 2px; }
+  .ah-bar a:hover, .ah-bar a:focus-visible { color: #fff; }
+  .ah-bar .ah-go:hover, .ah-bar .ah-go:focus-visible { border-color: #c6482d; }
+  .ah-bar a:focus-visible { outline: 2px solid #c6482d; outline-offset: 3px; }
+  @media (max-width: 560px) { .ah-bar .ah-sub { display: none; } }
+  @media print { .ah-bar { display: none; } }
+</style>
 </head>
 <body>
+<!-- ah-bar: link back to the portfolio (same bar on every project site) -->
+<div class="ah-bar"><div class="ah-bar-in">
+  <a href="https://abdellah-hassani.fr/" aria-label="Abdellah Hassani, portfolio"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <path d="M0 10 Q0 0 10 0 H50 L64 14 V54 Q64 64 54 64 H10 Q0 64 0 54 Z" fill="#1B3B6B"/>
+  <path d="M50 0 L64 14 H50 Z" fill="#C6482D"/>
+  <path transform="translate(6.56 44.49) scale(0.3141)" fill="#F3F4EF" d="M17.75-22.35L17.85-29.80L47.05-29.80L47.10-22.35L17.75-22.35ZM25.90-3.40L25.90-3.40Q25.90-1.85 24.88-0.93Q23.85 0 21.65 0L21.65 0L5.65 0Q3.50 0 2.45-0.93Q1.40-1.85 1.40-3.40L1.40-3.40Q1.40-4.50 1.93-5.28Q2.45-6.05 3.65-6.80L3.65-6.80L4.70-7.45Q6.35-8.45 7.28-9.93Q8.20-11.40 9.30-15.05L9.30-15.05L22.10-56.40Q23-59.35 22.75-60.68Q22.50-62 20.70-62.85L20.70-62.85Q19.30-63.55 18.73-64.45Q18.15-65.35 18.15-66.60L18.15-66.60Q18.15-68.20 19.20-69.10Q20.25-70 22.45-70L22.45-70L54.60-70Q56.80-70 57.85-69.10Q58.90-68.20 58.90-66.60L58.90-66.60Q58.90-65.25 58.28-64.38Q57.65-63.50 56.50-62.95L56.50-62.95Q55.25-62.35 55.03-61.33Q54.80-60.30 55.50-58.10L55.50-58.10L69.25-14.55Q70.30-11.20 71.15-9.63Q72-8.05 73.40-7.35L73.40-7.35Q75.15-6.45 75.75-5.60Q76.35-4.75 76.35-3.40L76.35-3.40Q76.35-1.85 75.30-0.93Q74.25 0 72.05 0L72.05 0L45.65 0Q43.40 0 42.38-0.93Q41.35-1.85 41.35-3.40L41.35-3.40Q41.35-4.65 42-5.43Q42.65-6.20 43.95-6.80L43.95-6.80L45.55-7.55Q46.85-8.15 46.65-9.18Q46.45-10.20 45.75-12.50L45.75-12.50L31.05-61.25L33.15-62.70L18.80-16.35Q18-13.80 17.98-12.23Q17.95-10.65 18.90-9.58Q19.85-8.50 21.95-7.40L21.95-7.40L23.35-6.70Q24.50-6.10 25.20-5.38Q25.90-4.65 25.90-3.40ZM96.00-29.40L96.00-36.85L138.35-36.85L138.35-29.40L96.00-29.40ZM109.50-58.90L109.50-11.10Q109.50-9.85 110.15-9.08Q110.80-8.30 112.05-7.80L112.05-7.80L113.95-7.10Q116.55-6.10 116.55-3.40L116.55-3.40Q116.55-1.85 115.50-0.93Q114.45 0 112.25 0L112.25 0L83.55 0Q81.35 0 80.30-0.93Q79.25-1.85 79.25-3.40L79.25-3.40Q79.25-6.10 81.85-7.10L81.85-7.10L83.75-7.80Q85.05-8.30 85.68-9.08Q86.30-9.85 86.30-11.10L86.30-11.10L86.30-58.90Q86.30-60.15 85.68-60.93Q85.05-61.70 83.75-62.20L83.75-62.20L81.85-62.90Q79.25-63.90 79.25-66.60L79.25-66.60Q79.25-68.20 80.30-69.10Q81.35-70 83.55-70L83.55-70L112.25-70Q114.45-70 115.50-69.10Q116.55-68.20 116.55-66.60L116.55-66.60Q116.55-63.90 113.95-62.90L113.95-62.90L112.05-62.20Q110.80-61.70 110.15-60.93Q109.50-60.15 109.50-58.90L109.50-58.90ZM153.55-58.90L153.55-11.10Q153.55-9.85 154.20-9.08Q154.85-8.30 156.10-7.80L156.10-7.80L158-7.10Q160.60-6.10 160.60-3.40L160.60-3.40Q160.60-1.85 159.55-0.93Q158.50 0 156.30 0L156.30 0L127.60 0Q125.40 0 124.35-0.93Q123.30-1.85 123.30-3.40L123.30-3.40Q123.30-6.10 125.90-7.10L125.90-7.10L127.80-7.80Q129.10-8.30 129.73-9.08Q130.35-9.85 130.35-11.10L130.35-11.10L130.35-58.90Q130.35-60.15 129.73-60.93Q129.10-61.70 127.80-62.20L127.80-62.20L125.90-62.90Q123.30-63.90 123.30-66.60L123.30-66.60Q123.30-68.20 124.35-69.10Q125.40-70 127.60-70L127.60-70L156.30-70Q158.50-70 159.55-69.10Q160.60-68.20 160.60-66.60L160.60-66.60Q160.60-63.90 158-62.90L158-62.90L156.10-62.20Q154.85-61.70 154.20-60.93Q153.55-60.15 153.55-58.90L153.55-58.90Z"/>
+</svg><span>Abdellah Hassani</span><span class="ah-sub">· Data &amp; IA</span></a>
+  <a class="ah-go" href="https://abdellah-hassani.fr/#catalogue">Tous les projets →</a>
+</div></div>
+<!-- /ah-bar -->
 <nav>
   <a class="marque" href="index.html">Greffier · Registres de mariage parisiens</a>
   <a href="demo.html">Démonstration</a>
